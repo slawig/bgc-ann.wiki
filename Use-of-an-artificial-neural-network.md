@@ -1,6 +1,6 @@
 # Python package ann
 
-This package summarizes the functions to approximation a marine ecosystem model by means of an artificial neural network (ANN) and, thus, to reduce the computational effort using this approximations as initial concentrations for a spin-up calculation.
+This package `ann` summarizes the functions to approximation a marine ecosystem model by means of an artificial neural network (ANN) and, thus, to reduce the computational effort using this approximations as initial concentrations for a spin-up calculation.
 
 This package contains four subpackages:
 * **network**: Contains basic functions for using neural networks and the SET algorithm.
