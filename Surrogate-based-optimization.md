@@ -1,5 +1,5 @@
 # Python package sbo
-This package summarizes the functions to identify the model parameters of a marine ecosystem model using the SBO.
+This package summarizes the functions to identify the model parameters of a marine ecosystem model using the surrogate-based optimization (SBO).
 
 This package contains three subpackages:
 - database:
