@@ -1,1 +1,1 @@
-Description of the package util
+This package `util` contains functions to run [Metos3D](https://metos3d.github.io/) (Marine Ecosystem Toolkit for Optimization and Simulation in 3-D) on the NEC HPC-Linux-Cluster of the CAU Kiel or a standalone computer. Furthermore, this package provides elementary functions to visualize the results of the different simulations.
