@@ -10,7 +10,7 @@ This package contains four subpackages:
 
 # Python scripts
 
-There are three groups of scripts:
+The scripts are available in the directory `ArtificialNeuralNetwork`. There are three groups of scripts:
 
 ##  Creation and training of ANNs
 The script `ANN_CreateNeuralNetwork.py` can be used to start the creation and training of new ANNs. For this purpose, the configuration of the ANN is read from the configuration file `ANN_Config_FCN.py` (for a fully connected network) or `ANN_Config_SET.py` (using the SET algorithm).
