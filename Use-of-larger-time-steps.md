@@ -41,7 +41,8 @@ The script `Timesteps.py` can be used to start the simulations using larger time
 ## Visualization of the results
 
 ### Functions for visulization
-The scripts `DecreasingTimestep_Plot.py`, `StepSizeControl_Plot.py`, and `Timestep_Plot.py` provides different functions to visualize the results.
+The scripts `DecreasingTimestep_Plot.py`, `StepSizeControl_Plot.py`, and `Timestep_Plot.py` provides different functions to visualize the results, respectively.
+
 
 ### Generate figures
 
@@ -53,15 +54,15 @@ Before executing the script, data must be downloaded from [Zenodo](https://doi.o
 ```
 export PYTHONPATH=path/util:path/timesteps:$PYTHONPATH
 ```
-where `path` stands for the path to the directory containing util and timesteps as subdirectories. From [Zenodo](https://doi.org/10.5281/zenodo.5644003) the database **DecreasingTimesteps_Database.db**, **StepControl_Database.db**, and **Timesteps_Database.db** and the two archives **Reference-Results.zip** and **ANN-Results.zip** must be downloaded.
+where `path` stands for the path to the directory containing util and timesteps as subdirectories. From [Zenodo](https://doi.org/10.5281/zenodo.5644003) the database **DecreasingTimesteps_Database.db** and **StepControl_Database.db** as well as from [Zenodo](https://doi.org/10.5281/zenodo.5643706) the database **Timesteps_Database.db** must be downloaded.
 
-In the script `Plots_ANN_Paper.py` the four globale variables must be adjusted:
-- `PATH_DATABASE`: Must contain the path (including the filename) of the database **ANN_Database.db**.
-- `PATH_ANN_RESULTS`: Must contain the path of the unzipped directory **ANN-Results.zip**.
-- `PATH_REFERENCE_RESULTS`: Must contain the path of the unzipped directory **Reference-Results.zip**.
-- `PATH_FIGURE`: Contains the path to a existing directory by saving the figures.
+In the script `AutomaticTimestepAdjustment_Plot.py` the four globale variables must be adjusted:
+* `PATH_DECREASING_TIMESTEPS_DATABASE`: Must contain the path (including the filename) of the database **DecreasingTimesteps_Database.db**.
+* `PATH_STEPSIZECONTROL_DATABASE`: Must contain the path (including the filename) of the database **StepControl_Database.db**.
+* `PATH_TIMESTEPS_DATABASE`: Must contain the path (including the filename) of the database **Timesteps_Database.db**.
+* `PATH_FIGURE`: Contains the path to an existing directory by saving the figures.
 
 Finally, the script can be executed by
 ```
-python3 Plots_ANN_Paper.py
+python3 AutomaticTimestepAdjustment_Plot.py
 ```
